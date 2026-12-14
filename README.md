@@ -1,8 +1,5 @@
 # Hi, I'm Iana 👋
 
-SDET in New York. I work on test automation, test infrastructure and CI/CD, and lately on building AI products and finding out how they break.
-
-**I build it. Then I try to break it.**
 
 ## 🌐 Socials:
 [![Website](https://img.shields.io/badge/Website-222222?style=for-the-badge&logo=githubpages&logoColor=white)](https://janagrit.github.io/)
