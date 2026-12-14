@@ -5,10 +5,6 @@
 [![Website](https://img.shields.io/badge/Website-222222?style=for-the-badge&logo=githubpages&logoColor=white)](https://janagrit.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ianagrytsenko)
 
-# 🔭 What I'm working on now
-- **Generative AI.** Building with language models and agents, and learning how to test them: how they fail, how to measure it, and how to stop a bad version from shipping.
-- **Quantum computing.** Learning it from the ground up.
-- **Learning in public.** Courses, certificates and small experiments, shared as they turn into something real.
 
 # 💻 Tech Stack:
 **Languages:**  
